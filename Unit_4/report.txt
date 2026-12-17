@@ -1,0 +1,14 @@
+LOG ANALYSIS REPORT
+==============================
+Total lines     : 25
+Total words     : 138
+Total characters: 1113
+INFO    : 5
+WARNING : 12
+ERROR   : 8
+Top 5 words:
+  warning: 12
+  user: 9
+  error: 8
+  login: 6
+  successful: 6
