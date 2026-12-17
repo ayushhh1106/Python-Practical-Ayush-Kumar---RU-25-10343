@@ -1,6 +1,6 @@
 # Python Practical Assignment
 
-- **Name:** <Ayush Kumar>
+- **Name:** Ayush Kumar
 - **Roll No:** <RU_25-10343>
 
 ## Questions attempted
